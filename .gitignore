@@ -2,9 +2,24 @@
 .DS_Store
 Thumbs.db
 
-# Arquivos locais do harness
+# Segredos e variáveis de ambiente
+.env
+.env.*
+*.pem
+*.key
+
+# Python e ambientes virtuais
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.sqlite3
+*.db
+
+# Arquivos locais do harness / agentes
 .claude/settings.local.json
 .antigravity/
+.hermes/
 *.local
 
 # Logs e temporários
